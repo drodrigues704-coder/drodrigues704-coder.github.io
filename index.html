@@ -327,13 +327,17 @@ footer p { margin: 0 0 6px; max-width: 62ch; }
 <script>
 (function () {
   var mapa = document.getElementById('mapa');
+  var sobre = null, foco = null; // projeto sob o rato e projeto com o foco do teclado
+  var atualizar = function () {
+    var p = sobre || foco;
+    if (p) mapa.setAttribute('data-ativo', p.dataset.area);
+    else mapa.removeAttribute('data-ativo');
+  };
   document.querySelectorAll('.projeto[data-area]').forEach(function (p) {
-    var ligar = function () { mapa.setAttribute('data-ativo', p.dataset.area); };
-    var desligar = function () { mapa.removeAttribute('data-ativo'); };
-    p.addEventListener('mouseenter', ligar);
-    p.addEventListener('mouseleave', desligar);
-    p.addEventListener('focusin', ligar);
-    p.addEventListener('focusout', desligar);
+    p.addEventListener('mouseenter', function () { sobre = p; atualizar(); });
+    p.addEventListener('mouseleave', function () { sobre = null; atualizar(); });
+    p.addEventListener('focusin', function () { foco = p; atualizar(); });
+    p.addEventListener('focusout', function () { foco = null; atualizar(); });
   });
 })();
 </script>
