@@ -83,6 +83,8 @@ a:focus-visible { outline: 2px solid var(--realce); outline-offset: 3px; border-
 .mapa[data-ativo="lisboa"] .g-lisboa > *,
 .mapa[data-ativo="vieira"] .g-vieira > *,
 .mapa[data-ativo="leca"] .g-leca > * { opacity: 1; }
+.mapa .g-milho .ponto { opacity: 0; }
+.mapa[data-ativo="milho"] .g-milho .ponto { opacity: 1; }
 .mapa[data-ativo="rh2"] #a-rh2, .mapa[data-ativo="lisboa"] #a-lisboa { fill: var(--realce); fill-opacity: .45; }
 
 /* ---------- texto ---------- */
@@ -178,6 +180,14 @@ footer p { margin: 0 0 6px; max-width: 62ch; }
         <path id="a-lisboa" class="area" d="M63.9,688.0L60.6,688.2L59.4,687.7L60.8,684.9L61.1,684.9L61.2,683.6L61.8,683.1L61.8,681.7L64.0,679.8L63.7,678.6L64.4,677.2L64.4,676.2L63.5,674.7L64.0,673.6L65.5,673.1L65.2,672.5L65.6,672.2L65.5,671.8L66.3,670.5L67.8,669.3L69.2,669.0L71.9,666.4L72.9,666.1L73.5,666.4L73.6,667.6L77.1,668.5L79.4,670.2L80.5,670.1L80.5,666.0L82.5,666.1L81.8,674.1L80.8,678.3L80.3,679.8L78.2,682.8L74.0,685.4L71.1,685.4L69.5,686.0L67.7,685.9L65.7,686.6Z"/>
         <text class="rotulo" x="47.4" y="684.1" text-anchor="end">Lisboa</text>
       </g>
+      <g class="g-milho" aria-hidden="true">
+        <circle class="ponto" cx="155.6" cy="145.0" r="8"/>
+        <circle class="ponto" cx="148.5" cy="172.2" r="8"/>
+        <circle class="ponto" cx="158.8" cy="397.0" r="8"/>
+        <circle class="ponto" cx="163.2" cy="579.9" r="8"/>
+        <circle class="ponto" cx="273.8" cy="715.2" r="8"/>
+        <circle class="ponto" cx="253.8" cy="820.5" r="8"/>
+      </g>
     </svg>
     <figcaption>Áreas de estudo. Os projetos sem área marcada cobrem Portugal Continental inteiro.</figcaption>
   </figure>
@@ -237,6 +247,14 @@ footer p { margin: 0 0 6px; max-width: 62ch; }
           <p>Oito indicadores, de precipitação e temperatura a graus-dia e dias sem geada, em dois cenários de emissões (SSP2-4.5 e SSP5-8.5) e três períodos futuros, com séries por região NUTS II.</p>
           <p class="dados">ClimateEU, downscaling de um ensemble de 8 modelos globais CMIP6.</p>
           <p class="links"><a class="abrir" href="https://drodrigues704-coder.github.io/ClimateEU_PT_showcase/">Abrir a aplicação</a><a href="https://github.com/drodrigues704-coder/ClimateEU_PT_showcase">Repositório</a></p>
+        </article>
+
+        <article class="projeto" data-area="milho">
+          <h3>Monitorização de milho por satélite</h3>
+          <p class="onde">Seis regiões, do Cávado ao Baixo Alentejo, campanha de 2025</p>
+          <p>A evolução semanal de 1&nbsp;090 parcelas de milho com 5 ha ou mais. Para cada uma mostra o ciclo por dois métodos, o destino provável (silagem ou grão) e a comparação com as parcelas da mesma região. Uma página própria explica onde o método ainda falha.</p>
+          <p class="dados">Sentinel-2, processado no Google Earth Engine, e parcelas do IFAP.</p>
+          <p class="links"><a class="abrir" href="https://drodrigues704-coder.github.io/milho-2025/">Abrir a aplicação</a><a href="https://github.com/drodrigues704-coder/milho-2025">Repositório</a></p>
         </article>
       </section>
 
