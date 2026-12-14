@@ -83,8 +83,8 @@ a:focus-visible { outline: 2px solid var(--realce); outline-offset: 3px; border-
 .mapa[data-ativo="lisboa"] .g-lisboa > *,
 .mapa[data-ativo="vieira"] .g-vieira > *,
 .mapa[data-ativo="leca"] .g-leca > * { opacity: 1; }
-.mapa .g-milho .ponto { opacity: 0; }
-.mapa[data-ativo="milho"] .g-milho .ponto { opacity: 1; }
+.mapa .g-milho .ponto, .mapa .g-milho .rotulo { opacity: 0; }
+.mapa[data-ativo="milho"] .g-milho .ponto, .mapa[data-ativo="milho"] .g-milho .rotulo { opacity: 1; }
 .mapa[data-ativo="rh2"] #a-rh2, .mapa[data-ativo="lisboa"] #a-lisboa { fill: var(--realce); fill-opacity: .45; }
 
 /* ---------- texto ---------- */
@@ -182,11 +182,17 @@ footer p { margin: 0 0 6px; max-width: 62ch; }
       </g>
       <g class="g-milho" aria-hidden="true">
         <circle class="ponto" cx="155.6" cy="145.0" r="8"/>
+        <text class="rotulo" x="170" y="145">Cávado</text>
         <circle class="ponto" cx="148.5" cy="172.2" r="8"/>
+        <text class="rotulo" x="163" y="185">Área Metropolitana do Porto</text>
         <circle class="ponto" cx="158.8" cy="397.0" r="8"/>
+        <text class="rotulo" x="173" y="404">Região de Coimbra</text>
         <circle class="ponto" cx="163.2" cy="579.9" r="8"/>
+        <text class="rotulo" x="178" y="587">Lezíria do Tejo</text>
         <circle class="ponto" cx="273.8" cy="715.2" r="8"/>
+        <text class="rotulo" x="259" y="722" text-anchor="end">Alentejo Central</text>
         <circle class="ponto" cx="253.8" cy="820.5" r="8"/>
+        <text class="rotulo" x="239" y="827.5" text-anchor="end">Baixo Alentejo</text>
       </g>
     </svg>
     <figcaption>Áreas de estudo. Os projetos sem área marcada cobrem Portugal Continental inteiro, exceto o do milho, que cobre seis regiões.</figcaption>
