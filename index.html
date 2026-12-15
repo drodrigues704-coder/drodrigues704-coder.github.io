@@ -9,6 +9,11 @@
 <meta property="og:description" content="Aplicações e estudos sobre clima, deteção remota e cadastro em Portugal.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://drodrigues704-coder.github.io/">
+<meta property="og:image" content="https://drodrigues704-coder.github.io/imagens/partilha.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Topo da página de Daniel Rodrigues, com o nome e o mapa das áreas de estudo">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:ital,wght@0,400;0,500;0,700;0,800;1,400&display=swap" rel="stylesheet">
@@ -117,6 +122,7 @@ h2 {
   transition: border-color .2s;
 }
 .projeto:hover, .projeto:focus-within { border-left-color: var(--realce); }
+.captura { display: block; width: 100%; height: auto; border: 1px solid var(--linha); border-radius: 4px; margin: 0 0 16px; }
 .projeto h3 { font-size: 24px; line-height: 1.2; font-weight: 700; letter-spacing: -.012em; color: var(--tinta); margin: 0 0 4px; }
 .onde { font-size: 15px; color: var(--suave); margin: 0 0 12px; }
 .projeto p { max-width: 62ch; margin: 0 0 10px; }
@@ -215,7 +221,17 @@ footer p { margin: 0 0 6px; max-width: 62ch; }
       <section aria-labelledby="t-apps">
         <h2 id="t-apps">Aplicações interativas</h2>
 
+        <article class="projeto" data-area="milho">
+          <img class="captura" src="imagens/milho-2025.webp" width="1200" height="750" loading="eager" alt="Aplicação Milho 2025 com a ficha de uma parcela, o gráfico semanal do índice de vegetação e a parcela sobre imagem de satélite">
+          <h3>Monitorização de milho por satélite</h3>
+          <p class="onde">Seis regiões, do Cávado ao Baixo Alentejo, campanha de 2025</p>
+          <p>A evolução semanal de 1&nbsp;090 parcelas de milho com 5 ha ou mais. Para cada uma mostra o ciclo por dois métodos, o destino provável (silagem ou grão) e a comparação com as parcelas da mesma região. Uma página própria explica onde o método ainda falha.</p>
+          <p class="dados">Sentinel-2, processado no Google Earth Engine, e parcelas do IFAP.</p>
+          <p class="links"><a class="abrir" href="https://drodrigues704-coder.github.io/milho-2025/">Abrir a aplicação</a><a href="https://github.com/drodrigues704-coder/milho-2025">Repositório</a></p>
+        </article>
+
         <article class="projeto" data-area="pt">
+          <img class="captura" src="imagens/atlas.webp" width="1200" height="750" loading="lazy" alt="Atlas bioclimático com o mapa da classificação de Portugal Continental e o painel de escolha do mapa">
           <h3>Atlas Bioclimático de Portugal Continental</h3>
           <p class="onde">Portugal Continental, normal climática 1991–2020</p>
           <p>A classificação bioclimática de Rivas-Martínez, com Köppen-Geiger como complemento, para cada célula da grelha. Ao escolher um lugar, mostra os índices, as séries anuais com tendência e o diagrama ombrotérmico ajustado à altitude.</p>
@@ -223,23 +239,8 @@ footer p { margin: 0 0 6px; max-width: 62ch; }
           <p class="links"><a class="abrir" href="https://drodrigues704-coder.github.io/atlas-bioclimatico-portugal/">Abrir o atlas</a><a href="https://github.com/drodrigues704-coder/atlas-bioclimatico-portugal">Repositório</a></p>
         </article>
 
-        <article class="projeto" data-area="pt">
-          <h3>Ondas de calor e de frio</h3>
-          <p class="onde">Portugal Continental, 1991–2025</p>
-          <p>Número, duração e intensidade das ondas de calor e de frio por região NUTS II. Há dois métodos de deteção à escolha, o da Organização Meteorológica Mundial e o de percentis. Tem um mapa por ano e séries temporais por região ou por ponto.</p>
-          <p class="dados">Reanálise CERRA (Copernicus).</p>
-          <p class="links"><a class="abrir" href="https://drodrigues704-coder.github.io/ondas_calor_frio_app/">Abrir a aplicação</a><a href="https://github.com/drodrigues704-coder/ondas_calor_frio_showcase">Repositório</a></p>
-        </article>
-
-        <article class="projeto" data-area="lisboa">
-          <h3>Ilha de calor urbano em Lisboa</h3>
-          <p class="onde">Lisboa, verões de 2018 a 2025</p>
-          <p>Mostra quando Lisboa fica mais quente ou mais fresca do que o campo à volta. De dia a cidade é mais fresca. De madrugada é mais quente. Tem mapas de dia e de madrugada, gráficos por freguesia e o ciclo da ilha de calor ao longo das 24 horas.</p>
-          <p class="dados">Temperatura da superfície do ECOSTRESS e zonas climáticas locais.</p>
-          <p class="links"><a class="abrir" href="https://drodrigues704-coder.github.io/UHI_Lisboa_showcase/">Abrir a aplicação</a><a href="https://github.com/drodrigues704-coder/UHI_Lisboa_showcase">Repositório</a></p>
-        </article>
-
         <article class="projeto" data-area="rh2">
+          <img class="captura" src="imagens/seca-rh2.webp" width="1200" height="750" loading="lazy" alt="Mapa da frequência de meses em seca na RH2, com as estações e a série mensal do índice">
           <h3>Seca meteorológica na RH2</h3>
           <p class="onde">Bacias do Cávado, Ave e Leça, 1995–2025</p>
           <p>Índices de seca SPI, SPEI e scPDSI em 37 estações, com um índice de risco de seca composto. Os mapas interpolados mostram a média de longo prazo e cada mês.</p>
@@ -248,34 +249,56 @@ footer p { margin: 0 0 6px; max-width: 62ch; }
         </article>
 
         <article class="projeto" data-area="pt">
+          <img class="captura" src="imagens/ondas.webp" width="1200" height="750" loading="lazy" alt="Mapa das ondas de calor na região Centro, com o painel de seleção da região, do método e da estatística">
+          <h3>Ondas de calor e de frio</h3>
+          <p class="onde">Portugal Continental, 1991–2025</p>
+          <p>Número, duração e intensidade das ondas de calor e de frio por região NUTS II. Há dois métodos de deteção à escolha, o da Organização Meteorológica Mundial e o de percentis. Tem um mapa por ano e séries temporais por região ou por ponto.</p>
+          <p class="dados">Reanálise CERRA (Copernicus).</p>
+          <p class="links"><a class="abrir" href="https://drodrigues704-coder.github.io/ondas_calor_frio_app/">Abrir a aplicação</a><a href="https://github.com/drodrigues704-coder/ondas_calor_frio_showcase">Repositório</a></p>
+        </article>
+
+        <article class="projeto" data-area="vieira">
+          <img class="captura" src="imagens/ortocadastro.webp" width="1200" height="750" loading="lazy" alt="Prédios digitalizados sobre o ortomosaico de drone de um bairro em Vieira do Minho">
+          <h3>Cadastro predial sobre ortomosaico de drone</h3>
+          <p class="onde">Um bairro em Vieira do Minho, dezembro de 2026 · em curso</p>
+          <p>Fiz o voo de drone, medi os pontos de controlo no terreno com RTK e digitalizei os prédios sobre o ortomosaico. Uma cortina compara o ortomosaico com as ortofotos oficiais. O separador do método mostra a precisão e a verificação da posição com LiDAR. A digitalização ainda está em curso, com garagens e anexos ainda incompletos.</p>
+          <p class="dados">366 fotografias de drone, 11 pontos de controlo, Agisoft Metashape e ArcGIS Pro.</p>
+          <p class="links"><a class="abrir" href="https://drodrigues704-coder.github.io/OrtoCadastro_showcase/">Abrir a aplicação</a><a href="https://github.com/drodrigues704-coder/OrtoCadastro_showcase">Repositório</a></p>
+        </article>
+
+        <article class="projeto" data-area="lisboa">
+          <img class="captura" src="imagens/lisboa.webp" width="1200" height="750" loading="lazy" alt="Mapa da temperatura da superfície em Lisboa, com a comparação entre freguesias">
+          <h3>Ilha de calor urbano em Lisboa</h3>
+          <p class="onde">Lisboa, verões de 2018 a 2025</p>
+          <p>Mostra quando Lisboa fica mais quente ou mais fresca do que o campo à volta. De dia a cidade é mais fresca. De madrugada é mais quente. Tem mapas de dia e de madrugada, gráficos por freguesia e o ciclo da ilha de calor ao longo das 24 horas.</p>
+          <p class="dados">Temperatura da superfície do ECOSTRESS e zonas climáticas locais.</p>
+          <p class="links"><a class="abrir" href="https://drodrigues704-coder.github.io/UHI_Lisboa_showcase/">Abrir a aplicação</a><a href="https://github.com/drodrigues704-coder/UHI_Lisboa_showcase">Repositório</a></p>
+        </article>
+
+        <article class="projeto" data-area="pt">
+          <img class="captura" src="imagens/projecoes.webp" width="1200" height="750" loading="lazy" alt="Mapa da precipitação total anual em Portugal Continental, com o gráfico por cenário de emissões">
           <h3>Projeções climáticas para Portugal Continental</h3>
           <p class="onde">Portugal Continental, de 1961–1990 até 2071–2100</p>
           <p>Oito indicadores, de precipitação e temperatura a graus-dia e dias sem geada. Há dois cenários de emissões (SSP2-4.5 e SSP5-8.5) e três períodos futuros. Tem também séries por região NUTS II.</p>
           <p class="dados">ClimateEU, downscaling de um ensemble de 8 modelos globais CMIP6.</p>
           <p class="links"><a class="abrir" href="https://drodrigues704-coder.github.io/ClimateEU_PT_showcase/">Abrir a aplicação</a><a href="https://github.com/drodrigues704-coder/ClimateEU_PT_showcase">Repositório</a></p>
         </article>
-
-        <article class="projeto" data-area="milho">
-          <h3>Monitorização de milho por satélite</h3>
-          <p class="onde">Seis regiões, do Cávado ao Baixo Alentejo, campanha de 2025</p>
-          <p>A evolução semanal de 1&nbsp;090 parcelas de milho com 5 ha ou mais. Para cada uma mostra o ciclo por dois métodos, o destino provável (silagem ou grão) e a comparação com as parcelas da mesma região. Uma página própria explica onde o método ainda falha.</p>
-          <p class="dados">Sentinel-2, processado no Google Earth Engine, e parcelas do IFAP.</p>
-          <p class="links"><a class="abrir" href="https://drodrigues704-coder.github.io/milho-2025/">Abrir a aplicação</a><a href="https://github.com/drodrigues704-coder/milho-2025">Repositório</a></p>
-        </article>
-
-        <article class="projeto" data-area="vieira">
-          <h3>Cadastro predial sobre ortomosaico de drone</h3>
-          <p class="onde">Um bairro em Vieira do Minho, dezembro de 2026</p>
-          <p>Fiz o voo de drone, medi os pontos de controlo no terreno com RTK e digitalizei os prédios sobre o ortomosaico. Uma cortina compara o ortomosaico com as ortofotos oficiais. O separador do método mostra a precisão e a verificação da posição com LiDAR. A digitalização ainda está em curso, com garagens e anexos ainda incompletos.</p>
-          <p class="dados">366 fotografias de drone, 11 pontos de controlo, Agisoft Metashape e ArcGIS Pro.</p>
-          <p class="links"><a class="abrir" href="https://drodrigues704-coder.github.io/OrtoCadastro_showcase/">Abrir a aplicação</a><a href="https://github.com/drodrigues704-coder/OrtoCadastro_showcase">Repositório</a></p>
-        </article>
       </section>
 
       <section aria-labelledby="t-plataformas">
         <h2 id="t-plataformas">Aplicações no Google Earth Engine e no ArcGIS Online</h2>
 
+        <article class="projeto" data-area="pt">
+          <img class="captura" src="imagens/areas-ardidas.webp" width="1200" height="750" loading="lazy" alt="Resultado de uma procura de áreas ardidas, com a imagem SWIR sobre o mapa e a lista de candidatos">
+          <h3>Delimitação de áreas ardidas</h3>
+          <p class="onde">Ocorrências de incêndio em Portugal</p>
+          <p>Uma ferramenta de apoio à fotointerpretação. A partir das coordenadas e da data de uma ocorrência, procura as áreas ardidas candidatas. Permite comparar as imagens de antes e depois do fogo. No fim, exporta a área escolhida para SIG.</p>
+          <p class="dados">Sentinel-2 e focos ativos VIIRS, no Google Earth Engine.</p>
+          <p class="links"><a class="abrir" href="https://drodrigues704.users.earthengine.app/view/detecaoareaardida">Abrir a aplicação</a></p>
+        </article>
+
         <article class="projeto" data-area="leca">
+          <img class="captura" src="imagens/leca.webp" width="1200" height="750" loading="lazy" alt="Mapa da ilha de calor da superfície na bacia do Leça, com a legenda por classe">
           <h3>Ilhas de calor e refúgios térmicos na bacia do Leça</h3>
           <p class="onde">Bacia do Rio Leça, 2015–2025</p>
           <p>Ilha de calor da superfície, conforto térmico e refúgios térmicos, ano a ano. Ao clicar num ponto mostra a evolução da temperatura nesse local. Um gráfico mostra a evolução das áreas e a tendência em toda a bacia.</p>
@@ -284,14 +307,7 @@ footer p { margin: 0 0 6px; max-width: 62ch; }
         </article>
 
         <article class="projeto" data-area="pt">
-          <h3>Delimitação de áreas ardidas</h3>
-          <p class="onde">Ocorrências de incêndio em Portugal</p>
-          <p>Uma ferramenta de apoio à fotointerpretação. A partir das coordenadas e da data de uma ocorrência, procura as áreas ardidas candidatas. Permite comparar as imagens de antes e depois do fogo. No fim, exporta a área escolhida para SIG.</p>
-          <p class="dados">Sentinel-2 e focos ativos VIIRS, no Google Earth Engine.</p>
-          <p class="links"><a class="abrir" href="https://drodrigues704.users.earthengine.app/view/detecaoareaardida">Abrir a aplicação</a></p>
-        </article>
-
-        <article class="projeto" data-area="pt">
+          <img class="captura" src="imagens/poluentes.webp" width="1200" height="750" loading="lazy" alt="Mapa da densidade de dióxido de azoto no distrito do Porto, com a tendência de 2020 a 2025">
           <h3>Poluentes atmosféricos por satélite</h3>
           <p class="onde">Portugal por distrito, 2020–2025</p>
           <p>Mostra os poluentes por distrito, ano a ano ou em média de todo o período, com a tendência do distrito. Dá também a série temporal de qualquer ponto. O raster pode ser descarregado em GeoTIFF.</p>
@@ -300,6 +316,7 @@ footer p { margin: 0 0 6px; max-width: 62ch; }
         </article>
 
         <article class="projeto" data-area="vieira">
+          <img class="captura" src="imagens/incendios-vieira.webp" width="1200" height="750" loading="lazy" alt="Painel com as ocorrências e a área ardida em Vieira do Minho, por freguesia e por causa">
           <h3>Incêndios rurais em Vieira do Minho</h3>
           <p class="onde">Concelho de Vieira do Minho, 2014–2024</p>
           <p>Painel com as ocorrências e a área ardida por freguesia, por tipo de causa e ao longo do tempo.</p>
@@ -314,6 +331,7 @@ footer p { margin: 0 0 6px; max-width: 62ch; }
         <h2 id="t-estudos">Estudos com resultados e figuras</h2>
 
         <article class="projeto" data-area="vieira">
+          <img class="captura" src="imagens/uso-solo.webp" width="1200" height="750" loading="lazy" alt="Mapa de uso e ocupação do solo do concelho de Vieira do Minho em 10 classes">
           <h3>Uso e ocupação do solo em Vieira do Minho</h3>
           <p class="onde">Concelho de Vieira do Minho</p>
           <p>Mapa de 10 classes de uso do solo com Random Forest, treinado com 840 pontos levantados no campo com RTK. A validação cruzada é espacial. Cada resultado foi auditado, incluindo os testes que baixaram a exatidão publicada.</p>
@@ -322,6 +340,7 @@ footer p { margin: 0 0 6px; max-width: 62ch; }
         </article>
 
         <article class="projeto" data-area="vieira">
+          <img class="captura" src="imagens/parcela-milho.webp" width="1200" height="750" loading="lazy" alt="Localização da parcela de milho no Minho e a parcela com os píxeis Sentinel-2 de 20 m">
           <h3>Monitorização de uma parcela de milho</h3>
           <p class="onde">Junto a Vieira do Minho, campanha de 2025</p>
           <p>Um boletim da parcela feito só com imagens de satélite. Dá o início, o pico e o fim do ciclo por dois métodos independentes. Tem ainda o diagnóstico de vigor e de humidade, a homogeneidade da parcela e uma estimativa de produção.</p>
