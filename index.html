@@ -266,6 +266,15 @@ footer p { margin: 0 0 6px; max-width: 62ch; }
           <p class="links"><a class="abrir" href="https://drodrigues704-coder.github.io/OrtoCadastro_showcase/">Abrir a aplicação</a><a href="https://github.com/drodrigues704-coder/OrtoCadastro_showcase">Repositório</a></p>
         </article>
 
+        <article class="projeto" data-area="vieira">
+          <img class="captura" src="imagens/uso-solo.webp" width="1200" height="750" loading="lazy" alt="Aplicação com o mapa de uso do solo de Vieira do Minho sobre imagem de satélite, a lista das classes com a área de cada uma e o painel da precisão com a matriz de confusão">
+          <h3>Uso e ocupação do solo em Vieira do Minho</h3>
+          <p class="onde">Concelho de Vieira do Minho, imagens de 2025</p>
+          <p>Mapa de 10 classes de uso do solo com Random Forest, com píxel de 10 m. O treino usa 799 pontos, 427 deles levantados no campo com RTK, e 554 polígonos desenhados sobre o ortofoto. Cada classe pode ser destacada no mapa, com a área que ocupa no concelho, e uma cortina compara a classificação com a imagem de satélite. O painel da precisão mostra a matriz de confusão de uma avaliação independente, em que cada ponto foi previsto por um modelo que nunca o viu.</p>
+          <p class="dados">Sentinel-1, Sentinel-2, LiDAR, modelos de elevação e COSc 2024.</p>
+          <p class="links"><a class="abrir" href="https://drodrigues704-coder.github.io/classificacao-lulc-showcase/">Abrir a aplicação</a><a href="https://github.com/drodrigues704-coder/classificacao-lulc-showcase">Repositório</a></p>
+        </article>
+
         <article class="projeto" data-area="lisboa">
           <img class="captura" src="imagens/lisboa.webp" width="1200" height="750" loading="lazy" alt="Mapa da temperatura da superfície em Lisboa, com a comparação entre freguesias">
           <h3>Ilha de calor urbano em Lisboa</h3>
@@ -329,15 +338,6 @@ footer p { margin: 0 0 6px; max-width: 62ch; }
 
       <section aria-labelledby="t-estudos">
         <h2 id="t-estudos">Estudos com resultados e figuras</h2>
-
-        <article class="projeto" data-area="vieira">
-          <img class="captura" src="imagens/uso-solo.webp" width="1200" height="750" loading="lazy" alt="Mapa de uso e ocupação do solo do concelho de Vieira do Minho em 10 classes">
-          <h3>Uso e ocupação do solo em Vieira do Minho</h3>
-          <p class="onde">Concelho de Vieira do Minho</p>
-          <p>Mapa de 10 classes de uso do solo com Random Forest. O treino usa 799 pontos, 427 deles levantados no campo com RTK, e 554 polígonos desenhados sobre o ortofoto. A validação cruzada é espacial. Cada resultado foi auditado, incluindo os testes que baixaram a exatidão publicada.</p>
-          <p class="dados">Sentinel-1, Sentinel-2, LiDAR e modelos de elevação.</p>
-          <p class="links"><a href="https://github.com/drodrigues704-coder/classificacao-lulc-showcase">Ver o estudo</a></p>
-        </article>
 
         <article class="projeto" data-area="vieira">
           <img class="captura" src="imagens/parcela-milho.webp" width="1200" height="750" loading="lazy" alt="Localização da parcela de milho no Minho e a parcela com os píxeis Sentinel-2 de 20 m">
