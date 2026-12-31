@@ -221,8 +221,26 @@ footer p { margin: 0 0 6px; max-width: 62ch; }
       <section aria-labelledby="t-apps">
         <h2 id="t-apps">Aplicações interativas</h2>
 
+        <article class="projeto" data-area="pt">
+          <img class="captura" src="imagens/atlas.webp" width="1200" height="750" loading="eager" alt="Atlas bioclimático com o mapa da classificação de Portugal Continental e o painel de escolha do mapa">
+          <h3>Atlas Bioclimático de Portugal Continental</h3>
+          <p class="onde">Portugal Continental, normal climática 1991–2020</p>
+          <p>A classificação bioclimática de Rivas-Martínez, com Köppen-Geiger como complemento, para cada célula da grelha. Ao escolher um lugar, mostra os índices, as séries anuais com tendência e o diagrama ombrotérmico ajustado à altitude.</p>
+          <p class="dados">Reanálises CERRA e CERRA-Land, validadas com as normais de 51 estações do IPMA.</p>
+          <p class="links"><a class="abrir" href="https://drodrigues704-coder.github.io/atlas-bioclimatico-portugal/">Abrir o atlas</a><a href="https://github.com/drodrigues704-coder/atlas-bioclimatico-portugal">Repositório</a></p>
+        </article>
+
+        <article class="projeto" data-area="vieira">
+          <img class="captura" src="imagens/uso-solo.webp" width="1200" height="750" loading="lazy" alt="Aplicação com o mapa de uso do solo de Vieira do Minho sobre imagem de satélite, a lista das classes com a área de cada uma e o painel da precisão com a matriz de confusão">
+          <h3>Uso e ocupação do solo em Vieira do Minho</h3>
+          <p class="onde">Concelho de Vieira do Minho, imagens de 2025</p>
+          <p>Mapa de 10 classes de uso do solo com Random Forest, com píxel de 10 m. O treino usa 799 pontos, 427 deles levantados no campo com RTK, e 554 polígonos desenhados sobre o ortofoto. Cada classe pode ser destacada no mapa, com a área que ocupa no concelho, e uma cortina compara a classificação com a imagem de satélite. O painel da precisão mostra a matriz de confusão de uma avaliação independente, em que cada ponto foi previsto por um modelo que nunca o viu.</p>
+          <p class="dados">Sentinel-1, Sentinel-2, LiDAR, modelos de elevação e COSc 2024.</p>
+          <p class="links"><a class="abrir" href="https://drodrigues704-coder.github.io/classificacao-lulc-showcase/">Abrir a aplicação</a><a href="https://github.com/drodrigues704-coder/classificacao-lulc-showcase">Repositório</a></p>
+        </article>
+
         <article class="projeto" data-area="milho">
-          <img class="captura" src="imagens/milho-2025.webp" width="1200" height="750" loading="eager" alt="Aplicação Milho 2025 com a ficha de uma parcela, o gráfico semanal do índice de vegetação e a parcela sobre imagem de satélite">
+          <img class="captura" src="imagens/milho-2025.webp" width="1200" height="750" loading="lazy" alt="Aplicação Milho 2025 com a ficha de uma parcela, o gráfico semanal do índice de vegetação e a parcela sobre imagem de satélite">
           <h3>Monitorização de milho por satélite</h3>
           <p class="onde">Seis regiões, do Cávado ao Baixo Alentejo, campanha de 2025</p>
           <p>A evolução semanal de 1&nbsp;090 parcelas de milho com 5 ha ou mais. Para cada uma mostra o ciclo por dois métodos, o destino provável (silagem ou grão) e a comparação com as parcelas da mesma região. Uma página própria explica onde o método ainda falha.</p>
@@ -230,13 +248,13 @@ footer p { margin: 0 0 6px; max-width: 62ch; }
           <p class="links"><a class="abrir" href="https://drodrigues704-coder.github.io/milho-2025/">Abrir a aplicação</a><a href="https://github.com/drodrigues704-coder/milho-2025">Repositório</a></p>
         </article>
 
-        <article class="projeto" data-area="pt">
-          <img class="captura" src="imagens/atlas.webp" width="1200" height="750" loading="lazy" alt="Atlas bioclimático com o mapa da classificação de Portugal Continental e o painel de escolha do mapa">
-          <h3>Atlas Bioclimático de Portugal Continental</h3>
-          <p class="onde">Portugal Continental, normal climática 1991–2020</p>
-          <p>A classificação bioclimática de Rivas-Martínez, com Köppen-Geiger como complemento, para cada célula da grelha. Ao escolher um lugar, mostra os índices, as séries anuais com tendência e o diagrama ombrotérmico ajustado à altitude.</p>
-          <p class="dados">Reanálises CERRA e CERRA-Land, validadas com as normais de 51 estações do IPMA.</p>
-          <p class="links"><a class="abrir" href="https://drodrigues704-coder.github.io/atlas-bioclimatico-portugal/">Abrir o atlas</a><a href="https://github.com/drodrigues704-coder/atlas-bioclimatico-portugal">Repositório</a></p>
+        <article class="projeto" data-area="vieira">
+          <img class="captura" src="imagens/ortocadastro.webp" width="1200" height="750" loading="lazy" alt="Prédios digitalizados sobre o ortomosaico de drone de um bairro em Vieira do Minho">
+          <h3>Cadastro predial sobre ortomosaico de drone</h3>
+          <p class="onde">Um bairro em Vieira do Minho, dezembro de 2026 · em curso</p>
+          <p>Fiz o voo de drone, medi os pontos de controlo no terreno com RTK e digitalizei os prédios sobre o ortomosaico. Uma cortina compara o ortomosaico com as ortofotos oficiais. O separador do método mostra a precisão e a verificação da posição com LiDAR. A digitalização ainda está em curso, com garagens e anexos ainda incompletos.</p>
+          <p class="dados">366 fotografias de drone, 11 pontos de controlo, Agisoft Metashape e ArcGIS Pro.</p>
+          <p class="links"><a class="abrir" href="https://drodrigues704-coder.github.io/OrtoCadastro_showcase/">Abrir a aplicação</a><a href="https://github.com/drodrigues704-coder/OrtoCadastro_showcase">Repositório</a></p>
         </article>
 
         <article class="projeto" data-area="rh2">
@@ -257,22 +275,13 @@ footer p { margin: 0 0 6px; max-width: 62ch; }
           <p class="links"><a class="abrir" href="https://drodrigues704-coder.github.io/ondas_calor_frio_app/">Abrir a aplicação</a><a href="https://github.com/drodrigues704-coder/ondas_calor_frio_showcase">Repositório</a></p>
         </article>
 
-        <article class="projeto" data-area="vieira">
-          <img class="captura" src="imagens/ortocadastro.webp" width="1200" height="750" loading="lazy" alt="Prédios digitalizados sobre o ortomosaico de drone de um bairro em Vieira do Minho">
-          <h3>Cadastro predial sobre ortomosaico de drone</h3>
-          <p class="onde">Um bairro em Vieira do Minho, dezembro de 2026 · em curso</p>
-          <p>Fiz o voo de drone, medi os pontos de controlo no terreno com RTK e digitalizei os prédios sobre o ortomosaico. Uma cortina compara o ortomosaico com as ortofotos oficiais. O separador do método mostra a precisão e a verificação da posição com LiDAR. A digitalização ainda está em curso, com garagens e anexos ainda incompletos.</p>
-          <p class="dados">366 fotografias de drone, 11 pontos de controlo, Agisoft Metashape e ArcGIS Pro.</p>
-          <p class="links"><a class="abrir" href="https://drodrigues704-coder.github.io/OrtoCadastro_showcase/">Abrir a aplicação</a><a href="https://github.com/drodrigues704-coder/OrtoCadastro_showcase">Repositório</a></p>
-        </article>
-
-        <article class="projeto" data-area="vieira">
-          <img class="captura" src="imagens/uso-solo.webp" width="1200" height="750" loading="lazy" alt="Aplicação com o mapa de uso do solo de Vieira do Minho sobre imagem de satélite, a lista das classes com a área de cada uma e o painel da precisão com a matriz de confusão">
-          <h3>Uso e ocupação do solo em Vieira do Minho</h3>
-          <p class="onde">Concelho de Vieira do Minho, imagens de 2025</p>
-          <p>Mapa de 10 classes de uso do solo com Random Forest, com píxel de 10 m. O treino usa 799 pontos, 427 deles levantados no campo com RTK, e 554 polígonos desenhados sobre o ortofoto. Cada classe pode ser destacada no mapa, com a área que ocupa no concelho, e uma cortina compara a classificação com a imagem de satélite. O painel da precisão mostra a matriz de confusão de uma avaliação independente, em que cada ponto foi previsto por um modelo que nunca o viu.</p>
-          <p class="dados">Sentinel-1, Sentinel-2, LiDAR, modelos de elevação e COSc 2024.</p>
-          <p class="links"><a class="abrir" href="https://drodrigues704-coder.github.io/classificacao-lulc-showcase/">Abrir a aplicação</a><a href="https://github.com/drodrigues704-coder/classificacao-lulc-showcase">Repositório</a></p>
+        <article class="projeto" data-area="pt">
+          <img class="captura" src="imagens/projecoes.webp" width="1200" height="750" loading="lazy" alt="Mapa da precipitação total anual em Portugal Continental, com o gráfico por cenário de emissões">
+          <h3>Projeções climáticas para Portugal Continental</h3>
+          <p class="onde">Portugal Continental, de 1961–1990 até 2071–2100</p>
+          <p>Oito indicadores, de precipitação e temperatura a graus-dia e dias sem geada. Há dois cenários de emissões (SSP2-4.5 e SSP5-8.5) e três períodos futuros. Tem também séries por região NUTS II.</p>
+          <p class="dados">ClimateEU, downscaling de um ensemble de 8 modelos globais CMIP6.</p>
+          <p class="links"><a class="abrir" href="https://drodrigues704-coder.github.io/ClimateEU_PT_showcase/">Abrir a aplicação</a><a href="https://github.com/drodrigues704-coder/ClimateEU_PT_showcase">Repositório</a></p>
         </article>
 
         <article class="projeto" data-area="lisboa">
@@ -282,15 +291,6 @@ footer p { margin: 0 0 6px; max-width: 62ch; }
           <p>Mostra quando Lisboa fica mais quente ou mais fresca do que o campo à volta. De dia a cidade é mais fresca. De madrugada é mais quente. Tem mapas de dia e de madrugada, gráficos por freguesia e o ciclo da ilha de calor ao longo das 24 horas.</p>
           <p class="dados">Temperatura da superfície do ECOSTRESS e zonas climáticas locais.</p>
           <p class="links"><a class="abrir" href="https://drodrigues704-coder.github.io/UHI_Lisboa_showcase/">Abrir a aplicação</a><a href="https://github.com/drodrigues704-coder/UHI_Lisboa_showcase">Repositório</a></p>
-        </article>
-
-        <article class="projeto" data-area="pt">
-          <img class="captura" src="imagens/projecoes.webp" width="1200" height="750" loading="lazy" alt="Mapa da precipitação total anual em Portugal Continental, com o gráfico por cenário de emissões">
-          <h3>Projeções climáticas para Portugal Continental</h3>
-          <p class="onde">Portugal Continental, de 1961–1990 até 2071–2100</p>
-          <p>Oito indicadores, de precipitação e temperatura a graus-dia e dias sem geada. Há dois cenários de emissões (SSP2-4.5 e SSP5-8.5) e três períodos futuros. Tem também séries por região NUTS II.</p>
-          <p class="dados">ClimateEU, downscaling de um ensemble de 8 modelos globais CMIP6.</p>
-          <p class="links"><a class="abrir" href="https://drodrigues704-coder.github.io/ClimateEU_PT_showcase/">Abrir a aplicação</a><a href="https://github.com/drodrigues704-coder/ClimateEU_PT_showcase">Repositório</a></p>
         </article>
       </section>
 
