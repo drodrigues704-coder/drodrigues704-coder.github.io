@@ -139,6 +139,33 @@ h2 {
 .abrir:hover { background: var(--realce); color: #fff; }
 .links a:not(.abrir) { align-self: center; }
 .nota-plataforma { margin: 14px 0 0; }
+.ficha { margin: 18px 0 0; max-width: 62ch; }
+.ficha summary {
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--tinta);
+  list-style: none;
+}
+.ficha summary::-webkit-details-marker { display: none; }
+.ficha summary::before {
+  content: "";
+  width: 6px; height: 6px;
+  border-right: 1.5px solid currentColor;
+  border-bottom: 1.5px solid currentColor;
+  transform: rotate(-45deg);
+  transition: transform .2s;
+}
+.ficha[open] summary::before { transform: translateY(-2px) rotate(45deg); }
+@media (hover: hover) { .ficha summary:hover { color: var(--realce); } }
+.ficha summary:focus-visible { outline: 2px solid var(--realce); outline-offset: 3px; border-radius: 2px; }
+.ficha dl { margin: 12px 0 0; padding-left: 14px; border-left: 1px solid var(--linha); }
+.ficha dt { font-size: 15px; font-weight: 700; color: var(--tinta); margin: 14px 0 2px; }
+.ficha dt:first-child { margin-top: 0; }
+.ficha dd { margin: 0; }
 
 footer { margin-top: 64px; font-size: 14px; color: var(--suave); }
 footer p { margin: 0 0 6px; max-width: 62ch; }
@@ -225,9 +252,20 @@ footer p { margin: 0 0 6px; max-width: 62ch; }
           <img class="captura" src="imagens/atlas.webp" width="1200" height="750" loading="eager" alt="Atlas bioclimático com o mapa da classificação de Portugal Continental e o painel de escolha do mapa">
           <h3>Atlas Bioclimático de Portugal Continental</h3>
           <p class="onde">Portugal Continental, normal climática 1991–2020</p>
-          <p>A classificação bioclimática de Rivas-Martínez, com Köppen-Geiger como complemento, para cada célula da grelha. Ao escolher um lugar, mostra os índices, as séries anuais com tendência e o diagrama ombrotérmico ajustado à altitude.</p>
+          <p>A classificação bioclimática de Rivas-Martínez, com Köppen-Geiger como complemento, para cada célula da grelha. Ao escolher um lugar, mostra as classes dessa célula. Os índices, as séries anuais e o diagrama ombrotérmico ficam na versão completa, que gera relatórios em PDF.</p>
           <p class="dados">Reanálises CERRA e CERRA-Land, validadas com as normais de 51 estações do IPMA.</p>
           <p class="links"><a class="abrir" href="https://drodrigues704-coder.github.io/atlas-bioclimatico-portugal/">Abrir o atlas</a><a href="https://github.com/drodrigues704-coder/atlas-bioclimatico-portugal">Repositório</a></p>
+          <details class="ficha">
+            <summary>Para que serve e o que falta</summary>
+            <dl>
+              <dt>Que problema permite analisar</dt>
+              <dd>Mostra que clima tem cada lugar do continente na normal de 1991–2020 e que vegetação esse clima favorece, segundo a classificação de Rivas-Martínez.</dd>
+              <dt>Quem poderia beneficiar</dt>
+              <dd>Técnicos florestais ou proprietários que escolhem espécies para plantar ou para restaurar. O termotipo e o ombrotipo limitam o que cresce em cada sítio.</dd>
+              <dt>O que falta para uso operacional</dt>
+              <dd>As células da CERRA têm 5,5&nbsp;km de lado e não veem o frio dos fundos de vale. Nas estações de vale, as mínimas da CERRA chegam a ser 2 a 4&nbsp;°C mais altas do que as observadas. No verão a precipitação fica cerca de 20&nbsp;% acima da das estações do IPMA. Para decidir numa parcela falta a escala local, que só a visita ao terreno dá.</dd>
+            </dl>
+          </details>
         </article>
 
         <article class="projeto" data-area="vieira">
@@ -237,6 +275,17 @@ footer p { margin: 0 0 6px; max-width: 62ch; }
           <p>Mapa de 10 classes de uso do solo com Random Forest, com píxel de 10 m. O treino usa 799 pontos, 427 deles levantados no campo com RTK, e 554 polígonos desenhados sobre o ortofoto. Cada classe pode ser destacada no mapa, com a área que ocupa no concelho, e uma cortina compara a classificação com a imagem de satélite. O painel da precisão mostra a matriz de confusão de uma avaliação independente, em que cada ponto foi previsto por um modelo que nunca o viu.</p>
           <p class="dados">Sentinel-1, Sentinel-2, LiDAR, modelos de elevação e COSc 2024.</p>
           <p class="links"><a class="abrir" href="https://drodrigues704-coder.github.io/classificacao-lulc-showcase/">Abrir a aplicação</a><a href="https://github.com/drodrigues704-coder/classificacao-lulc-showcase">Repositório</a></p>
+          <details class="ficha">
+            <summary>Para que serve e o que falta</summary>
+            <dl>
+              <dt>Que problema permite analisar</dt>
+              <dd>Mostra o que ocupa cada píxel de 10&nbsp;m do concelho, com as invasoras separadas das outras folhosas e o eucalipto numa classe própria.</dd>
+              <dt>Quem poderia beneficiar</dt>
+              <dd>Uma câmara municipal ou um gabinete técnico florestal que precise de saber onde estão as manchas de invasoras e de eucalipto no concelho.</dd>
+              <dt>O que falta para uso operacional</dt>
+              <dd>A exatidão é de 78&nbsp;% numa avaliação independente, mas as coníferas, as invasoras e o solo nu ficam abaixo de 0,70 de F1. Rocha, mato e solo nu confundem-se porque se misturam dentro do mesmo píxel. Os pontos medidos com RTK concentram-se junto a caminhos, em terreno acessível. As encostas íngremes e o interior das matas ficam menos representados. O mapa não tem precisão cadastral.</dd>
+            </dl>
+          </details>
         </article>
 
         <article class="projeto" data-area="milho">
@@ -246,6 +295,17 @@ footer p { margin: 0 0 6px; max-width: 62ch; }
           <p>A evolução semanal de 1&nbsp;090 parcelas de milho com 5 ha ou mais. Para cada uma mostra o ciclo por dois métodos, o destino provável (silagem ou grão) e a comparação com as parcelas da mesma região. Uma página própria explica onde o método ainda falha.</p>
           <p class="dados">Sentinel-2, processado no Google Earth Engine, e parcelas do IFAP.</p>
           <p class="links"><a class="abrir" href="https://drodrigues704-coder.github.io/milho-2025/">Abrir a aplicação</a><a href="https://github.com/drodrigues704-coder/milho-2025">Repositório</a></p>
+          <details class="ficha">
+            <summary>Para que serve e o que falta</summary>
+            <dl>
+              <dt>Que problema permite analisar</dt>
+              <dd>Mostra como evolui cada parcela de milho ao longo da campanha. Dá as datas de início e de fim do ciclo, além do destino provável, silagem ou grão.</dd>
+              <dt>Quem poderia beneficiar</dt>
+              <dd>Quem controla as declarações das parcelas, porque o destino provável pode ser comparado com a finalidade declarada ao IFAP. Serve também a quem acompanha várias parcelas e quer ver quais ficam abaixo das vizinhas da mesma região.</dd>
+              <dt>O que falta para uso operacional</dt>
+              <dd>A produção ainda não foi comparada com colheitas reais, nem há dados de campo de 2025 para validar as datas do ciclo. No Norte a regra do destino falha mais, porque o corte feito ao longo de várias semanas parece grão. Em 399 parcelas o fim do ciclo cai em semanas sem imagens limpas, por isso a aplicação mostra um intervalo em vez de uma data.</dd>
+            </dl>
+          </details>
         </article>
 
         <article class="projeto" data-area="vieira">
